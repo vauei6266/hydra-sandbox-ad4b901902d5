@@ -28,7 +28,7 @@ concurrency:
 jobs:
   bencher:
     name: Bencher
-    runs-on: self-hosted-hoprnet-bigger
+    runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
       - name: Harden Runner

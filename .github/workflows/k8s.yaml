@@ -18,7 +18,7 @@ permissions:
 jobs:
   deploy:
     name: deploy
-    runs-on: self-hosted-hoprnet-small
+    runs-on: ubuntu-latest
     if: github.event.label.name == 'deploy_nodes' && github.event.action == 'labeled'
     steps:
       - name: Harden Runner
@@ -78,7 +78,7 @@ jobs:
 
   undeploy:
     name: undeploy
-    runs-on: self-hosted-hoprnet-small
+    runs-on: ubuntu-latest
     if: github.event.label.name == 'deploy_nodes' && github.event.action == 'unlabeled'
     steps:
       - name: Harden Runner

@@ -33,7 +33,7 @@ concurrency:
 jobs:
   docker:
     name: Docker
-    runs-on: self-hosted-hoprnet-bigger
+    runs-on: ubuntu-latest
     # Skip hopr-pluto builds unless explicitly enabled via BUILD_HOPR_PLUTO_DOCKER variable
     if: inputs.package != 'hopr-pluto' || vars.BUILD_HOPR_PLUTO_DOCKER == 'true' || contains(github.event.pull_request.labels.*.name, 'build:hopr-pluto')
     timeout-minutes: 60

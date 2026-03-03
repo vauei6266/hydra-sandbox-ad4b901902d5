@@ -25,7 +25,7 @@ permissions: {}
 jobs:
   zizmor:
     name: Zizmor
-    runs-on: self-hosted-hoprnet-bigger
+    runs-on: ubuntu-latest
     permissions:
       contents: read
       security-events: write

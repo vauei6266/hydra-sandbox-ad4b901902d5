@@ -27,7 +27,7 @@ permissions:
 jobs:
   detect-unused-dependencies:
     name: Redundant cargo dependencies
-    runs-on: self-hosted-hoprnet-bigger
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Harden Runner
